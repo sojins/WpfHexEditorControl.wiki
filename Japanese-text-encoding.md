@@ -1,0 +1,1 @@
+http://www.mysql.gr.jp/frame/modules/bwiki/index.php?plugin=attach&refer=matsunobu&openfile=MySQLUC2007-JapaneseCharset.pdf
